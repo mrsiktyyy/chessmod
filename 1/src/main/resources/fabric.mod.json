@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "chessmod",
+  "version": "${version}",
+  "name": "Chess Mod",
+  "description": "Play chess inside Minecraft: profiles with ELO, player list, rooms and spectator mode with game chat.",
+  "authors": [
+    "ChessMod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.chessmod.ChessMod"
+    ],
+    "client": [
+      "com.chessmod.client.ChessModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
